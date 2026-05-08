@@ -4,6 +4,20 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled files
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
 ### Eclipse ###
 .apt_generated
 .classpath
@@ -27,4 +41,3 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Store
